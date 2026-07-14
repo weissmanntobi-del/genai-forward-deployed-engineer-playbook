@@ -1,9 +1,38 @@
 # Google Cloud GenAI Forward Deployed Engineer I–IV Repository
 
+An independent, production-oriented interview and implementation
+repository focused on Google Cloud GenAI FDE preparation.
+
+> **Independent educational project:** This repository is not affiliated
+> with, endorsed by, sponsored by, or produced by Google. The FDE I–IV
+> progression is an unofficial preparation framework based on publicly
+> available role descriptions and production engineering practices.
+
 > **Classification:** Required  
 > **Target:** All levels
 
 A production-oriented interview and implementation repository for candidates progressing from **FDE I engineering foundations** to **FDE IV portfolio and executive ownership**. Candidates do not merely read questions: they discover a customer problem, choose boundaries, design alternatives, implement a governed system, evaluate it, operate it under failure, defend the economics, and communicate a release decision.
+
+## Companion Book
+
+This repository is the implementation and practice companion to
+**[Complete GenAI Forward Deployed Engineer Interview System](https://tobiweissmann.gumroad.com/l/dlufiv)**.
+
+The repository provides runnable code, tests, cases, evaluation fixtures,
+incident exercises and readiness evidence. The companion book provides
+extended explanations, interview strategy and additional guided material.
+
+## Repository and Companion Book
+
+| GitHub repository | Companion book |
+|---|---|
+| Runnable implementation | Extended conceptual explanations |
+| Tests and evaluation scripts | Guided interview strategy |
+| Practical system-design cases | Additional walkthroughs and context |
+| Incident and red-team exercises | Structured study narrative |
+| Readiness evidence | Broader preparation material |
+
+**Book:** [Complete GenAI Forward Deployed Engineer Interview System](https://tobiweissmann.gumroad.com/l/dlufiv)
 
 ## Version 2.0 premium upgrade
 
@@ -86,7 +115,19 @@ The repository currently passes:
 - Six of six deterministic evaluation cases and the 90% technical release gate.
 - Content, metadata, link, red-team diversity, and manifest validation.
 
-The internal quality model estimates **4.6/5**, but that is a controlled self-audit—not external buyer validation. Live interviewer calibration, credentialed cloud integration, production load/security testing, and buyer outcomes remain external evidence.
+## Verification
+
+The current release passes the repository's automated test, content,
+duplication, link, evaluation and orchestration checks.
+
+See:
+
+- `VERIFICATION_REPORT.md`
+- `QUALITY_AUDIT_REPORT.md`
+- `PRODUCT_QUALITY_STANDARD.md`
+
+Automated verification does not replace independent interviewer review,
+credentialed cloud testing or candidate outcome evidence.
 
 Read [`QUALITY_AUDIT_REPORT.md`](QUALITY_AUDIT_REPORT.md) and [`VERIFICATION_REPORT.md`](VERIFICATION_REPORT.md) before making commercial claims.
 

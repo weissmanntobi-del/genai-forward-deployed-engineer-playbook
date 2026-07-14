@@ -3,6 +3,8 @@
 > **Classification:** Required  
 > **Target:** All levels
 
+This repository is the implementation and practice companion to
+**[Complete GenAI Forward Deployed Engineer Interview System](https://tobiweissmann.gumroad.com/l/dlufiv)**.
 
 **This is the only authoritative starting document for the repository.** Other maps and plans support this guide; they do not replace it.
 
