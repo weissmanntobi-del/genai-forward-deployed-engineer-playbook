@@ -1,0 +1,2 @@
+groups:security
+Security-sensitive guidance: enforce identity at retrieval and tool boundaries, preserve tenant isolation, minimize data, log policy decisions, classify sources, and test indirect prompt injection. Use layered controls such as IAM, network boundaries, content inspection, sandboxing, approvals, and incident response. Never rely on a system prompt as the sole authorization mechanism.

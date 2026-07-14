@@ -1,0 +1,2 @@
+groups:all
+Forward deployed engineering starts with a measurable workflow problem, not a model demo. Baseline cycle time, error rate, escalation rate, revenue leakage, or support cost. Identify users, decision makers, data owners, compliance boundaries, and adoption friction. Define an MVP that proves one risky assumption and a success metric connected to customer value.

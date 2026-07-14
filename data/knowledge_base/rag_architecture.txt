@@ -1,0 +1,2 @@
+groups:all
+Enterprise retrieval begins with source ownership, permissions, parsing quality, chunking, metadata, and freshness. Query-time authorization must filter inaccessible material before generation. Measure retrieval recall separately from answer quality. Citations should resolve to source evidence. Production design also needs index update strategy, deletion propagation, tenant isolation, abstention, latency budgets, and incident recovery.

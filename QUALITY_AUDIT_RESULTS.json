@@ -1,0 +1,286 @@
+{
+  "checks": [
+    {
+      "dimension": "architecture_depth",
+      "evidence": "all 8 assets >= 900 words; min=900",
+      "name": "core_module_depth",
+      "passed": true,
+      "weight": 3
+    },
+    {
+      "dimension": "clarity",
+      "evidence": "each core module has at least eight decision-oriented sections",
+      "name": "core_module_structure",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "answer_calibration",
+      "evidence": "required structure present in 8 assets",
+      "name": "core_answer_calibration",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "interview_usefulness",
+      "evidence": "all 8 assets >= 220 words; min=229",
+      "name": "case_prompt_depth",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "interview_usefulness",
+      "evidence": "required structure present in 8 assets",
+      "name": "case_prompt_structure",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "examples_cases",
+      "evidence": "max five-token-shingle Jaccard=0.007 (01_PROMPT.md <> 01_PROMPT.md); limit=0.180",
+      "name": "case_prompt_differentiation",
+      "passed": true,
+      "weight": 3
+    },
+    {
+      "dimension": "architecture_depth",
+      "evidence": "all 8 assets >= 1000 words; min=1063",
+      "name": "deep_answer_keys",
+      "passed": true,
+      "weight": 4
+    },
+    {
+      "dimension": "architecture_depth",
+      "evidence": "answer h2 counts=[12, 13, 13, 13, 13, 14, 15, 14]",
+      "name": "answer_key_section_depth",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "answer_calibration",
+      "evidence": "required structure present in 8 assets",
+      "name": "answer_key_calibration",
+      "passed": true,
+      "weight": 3
+    },
+    {
+      "dimension": "examples_cases",
+      "evidence": "max five-token-shingle Jaccard=0.000 (02_STRONG_ANSWER.md <> 02_STRONG_ANSWER.md); limit=0.120",
+      "name": "answer_key_differentiation",
+      "passed": true,
+      "weight": 4
+    },
+    {
+      "dimension": "answer_calibration",
+      "evidence": "all 8 assets >= 210 words; min=218",
+      "name": "case_scorecard_depth",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "answer_calibration",
+      "evidence": "required structure present in 8 assets",
+      "name": "case_scorecard_actionability",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "examples_cases",
+      "evidence": "max five-token-shingle Jaccard=0.024 (03_SCORECARD.md <> 03_SCORECARD.md); limit=0.200",
+      "name": "case_scorecard_differentiation",
+      "passed": true,
+      "weight": 3
+    },
+    {
+      "dimension": "interview_usefulness",
+      "evidence": "all 8 assets >= 350 words; min=354",
+      "name": "mock_interview_depth",
+      "passed": true,
+      "weight": 3
+    },
+    {
+      "dimension": "interview_usefulness",
+      "evidence": "required structure present in 8 assets",
+      "name": "mock_interview_structure",
+      "passed": true,
+      "weight": 3
+    },
+    {
+      "dimension": "examples_cases",
+      "evidence": "max five-token-shingle Jaccard=0.000 (07_FDE_IV_EXECUTIVE.md <> 08_FDE_IV_PLATFORM.md); limit=0.180",
+      "name": "mock_interview_differentiation",
+      "passed": true,
+      "weight": 4
+    },
+    {
+      "dimension": "learning_flow",
+      "evidence": "all 4 assets >= 180 words; min=197",
+      "name": "level_roadmap_depth",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "answer_calibration",
+      "evidence": "all 4 assets >= 150 words; min=152",
+      "name": "level_scorecard_depth",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "answer_calibration",
+      "evidence": "all 4 assets >= 150 words; min=161",
+      "name": "behavioral_calibration_depth",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "learning_flow",
+      "evidence": "all 4 assets >= 100 words; min=102",
+      "name": "level_boundary_depth",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "learning_flow",
+      "evidence": "max five-token-shingle Jaccard=0.033 (01_SCORECARD.md <> 01_SCORECARD.md); limit=0.200",
+      "name": "level_scorecard_differentiation",
+      "passed": true,
+      "weight": 3
+    },
+    {
+      "dimension": "learning_flow",
+      "evidence": "max five-token-shingle Jaccard=0.000 (02_BEHAVIORAL_STORIES.md <> 02_BEHAVIORAL_STORIES.md); limit=0.180",
+      "name": "behavioral_differentiation",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "examples_cases",
+      "evidence": "all answer keys contain case-specific architecture and outcome vocabulary",
+      "name": "domain_specific_answer_evidence",
+      "passed": true,
+      "weight": 4
+    },
+    {
+      "dimension": "practical_engineering",
+      "evidence": "retrieval -> model -> policy -> tool -> model path is explicit",
+      "name": "model_tool_path_wired",
+      "passed": true,
+      "weight": 4
+    },
+    {
+      "dimension": "practical_engineering",
+      "evidence": "tool registry distinguishes approval and ambiguous timeout state",
+      "name": "tool_risk_and_approval",
+      "passed": true,
+      "weight": 3
+    },
+    {
+      "dimension": "practical_engineering",
+      "evidence": "Google Gen AI SDK automatic function execution is disabled",
+      "name": "vertex_manual_function_control",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "practical_engineering",
+      "evidence": "full-service tests=8",
+      "name": "full_path_test_depth",
+      "passed": true,
+      "weight": 4
+    },
+    {
+      "dimension": "buyer_expectations",
+      "evidence": "fixtures=25 categories=25 controls=18",
+      "name": "red_team_diversity",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "premium_value",
+      "evidence": "all Markdown assets classified and targeted",
+      "name": "metadata_completeness",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "premium_value",
+      "evidence": "no TODO/TBD/FIXME/book URL placeholders",
+      "name": "no_placeholder_copy",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "premium_value",
+      "evidence": "all relative Markdown links resolve",
+      "name": "internal_links",
+      "passed": true,
+      "weight": 2
+    },
+    {
+      "dimension": "disappointment_risk",
+      "evidence": "audit evaluates depth, duplication, structure, domain evidence, and runnable wiring",
+      "name": "substantive_quality_controls",
+      "passed": true,
+      "weight": 5
+    }
+  ],
+  "checks_passed": 32,
+  "checks_total": 32,
+  "dimensions": {
+    "answer_calibration": {
+      "passed_weight": 13,
+      "score_out_of_5": 4.6,
+      "total_weight": 13
+    },
+    "architecture_depth": {
+      "passed_weight": 9,
+      "score_out_of_5": 4.6,
+      "total_weight": 9
+    },
+    "buyer_expectations": {
+      "passed_weight": 2,
+      "score_out_of_5": 4.6,
+      "total_weight": 2
+    },
+    "clarity": {
+      "passed_weight": 2,
+      "score_out_of_5": 4.6,
+      "total_weight": 2
+    },
+    "disappointment_risk": {
+      "passed_weight": 5,
+      "score_out_of_5": 4.6,
+      "total_weight": 5
+    },
+    "examples_cases": {
+      "passed_weight": 18,
+      "score_out_of_5": 4.6,
+      "total_weight": 18
+    },
+    "interview_usefulness": {
+      "passed_weight": 10,
+      "score_out_of_5": 4.6,
+      "total_weight": 10
+    },
+    "learning_flow": {
+      "passed_weight": 9,
+      "score_out_of_5": 4.6,
+      "total_weight": 9
+    },
+    "practical_engineering": {
+      "passed_weight": 13,
+      "score_out_of_5": 4.6,
+      "total_weight": 13
+    },
+    "premium_value": {
+      "passed_weight": 6,
+      "score_out_of_5": 4.6,
+      "total_weight": 6
+    }
+  },
+  "estimated_premium_rating": 4.6,
+  "passed": true,
+  "rating_ceiling_explanation": "The automated model is intentionally capped at 4.6/5; live interviewer calibration, credentialed cloud validation, and buyer outcomes require human/external evidence.",
+  "weighted_pass_ratio": 1.0
+}

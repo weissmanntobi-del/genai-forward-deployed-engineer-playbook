@@ -1,0 +1,2 @@
+groups:all
+A production agent needs explicit tool contracts, least privilege, argument validation, timeouts, idempotency, bounded retries, audit events, and human approval for consequential actions. Separate planning from execution and treat tool output as untrusted. Evaluate tool selection, parameter correctness, recovery, and refusal behavior—not only final-answer fluency.

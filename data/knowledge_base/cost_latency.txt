@@ -1,0 +1,2 @@
+groups:all
+Cost and latency are architecture inputs. Track prompt, retrieval, tool, model, and post-processing time separately. Use model routing, caching, context compression, batching, asynchronous work, and bounded agent steps where quality permits. Report cost per successful business outcome rather than token cost alone, and protect tail latency with timeouts and graceful degradation.

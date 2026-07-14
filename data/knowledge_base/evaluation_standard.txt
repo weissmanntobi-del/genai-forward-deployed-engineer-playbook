@@ -1,0 +1,2 @@
+groups:all
+A production GenAI release needs task-specific quality, groundedness, safety, latency, and cost thresholds. Evaluate representative slices, adversarial cases, access-control behavior, tool failures, and abstention. Block release when critical safety expectations fail, when responses lack authorized evidence, or when the agreed pass rate is below the gate. Canary traffic, tracing, rollback ownership, and post-release monitoring complete the control loop.
